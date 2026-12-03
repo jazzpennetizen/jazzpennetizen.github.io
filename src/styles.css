@@ -1,7 +1,9 @@
+/* Author: Jasmine Peña  */
+/* Modified: 12/2/26     */
 /* Page Background & Default Typography */
 body {
   background-color: #F896A2;
-  color: #2B1A1D; /* Deep charcoal-berry for readable contrast */
+  color: #2B1A1D;
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
   padding: 20px;
@@ -24,21 +26,42 @@ a:hover {
   color: #4A0510;
 }
 
-/* Table & Responsive Cell Images */
+/* Table: Left-Aligned & 50% Width on Desktop */
 table {
   border-collapse: collapse;
-  width: 100%;
-  max-width: 800px;
+  width: 50%;             /* Takes up 50% of the browser window */
+  min-width: 500px;       /* Prevents the table from getting too narrow on medium windows */
+  margin-left: 0;         /* Explicitly aligns the table to the left */
+  margin-right: auto;
   table-layout: fixed;
-  background-color: #FFF5F6; /* Soft off-white pink so table content stands out */
+  background-color: #FFF5F6;
 }
 
+/* Mobile Adjustment: Full width on phones so columns aren't cramped */
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+/* Table Cells & Column Balance */
 td, th {
   border: 1px solid #D96B78;
-  padding: 10px;
+  padding: 15px;
   vertical-align: top;
 }
 
+/* Optional: Gives the 2nd column (bio/spanned cell) slightly more room than the 1st */
+td:first-child {
+  width: 40%;
+}
+
+td:last-child {
+  width: 60%;
+}
+
+/* Responsive Images Inside Cells */
 td img {
   max-width: 100%;
   height: auto;
