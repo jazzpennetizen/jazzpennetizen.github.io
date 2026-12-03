@@ -1,0 +1,46 @@
+/* Page Background & Default Typography */
+body {
+  background-color: #F896A2;
+  color: #2B1A1D; /* Deep charcoal-berry for readable contrast */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+/* Paragraph Width */
+p {
+  max-width: 60ch;
+}
+
+/* Links */
+a {
+  color: #7A0C1D;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #4A0510;
+}
+
+/* Table & Responsive Cell Images */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 600px;
+  table-layout: fixed;
+  background-color: #FFF5F6; /* Soft off-white pink so table content stands out */
+}
+
+td, th {
+  border: 1px solid #D96B78;
+  padding: 10px;
+  vertical-align: top;
+}
+
+td img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
