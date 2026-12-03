@@ -28,7 +28,7 @@ a:hover {
 table {
   border-collapse: collapse;
   width: 100%;
-  max-width: 600px;
+  max-width: 800px;
   table-layout: fixed;
   background-color: #FFF5F6; /* Soft off-white pink so table content stands out */
 }
